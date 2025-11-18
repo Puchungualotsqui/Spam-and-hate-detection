@@ -1,0 +1,2 @@
+Hate Speech dataset: https://www.kaggle.com/datasets/mrmorj/hate-speech-and-offensive-language-dataset
+Spam dataset: https://www.kaggle.com/datasets/uciml/sms-spam-collection-dataset

@@ -1,0 +1,9 @@
+spam.csv
+SpamDataset.zip
+HateSpeechDataset.zip
+hate_speech.csv
+spam_hate_model/
+spam_hate_classifier/
+.git/
+.ipynb_checkpoints/
+.venv/
